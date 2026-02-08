@@ -53,7 +53,9 @@ const HeroSection = () => {
             <Linkedin size={20} />
           </a>
           <a
-            href="mailto:swayam@example.com"
+            href="https://mail.google.com/mail/?view=cm&to=swayamsaini9@gmail.com"
+            target="_blank"
+            rel="noopener noreferrer"
             className="p-3 rounded-lg border border-border hover:border-primary hover:text-primary transition-all duration-300 card-hover"
           >
             <Mail size={20} />
