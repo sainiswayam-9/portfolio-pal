@@ -27,7 +27,7 @@ const AboutSection = () => {
             {
               icon: MapPin,
               title: "Location",
-              desc: "Chandigarh, India — Open to relocation for opportunities worldwide",
+              desc: "Delhi, India — Open to relocation for opportunities worldwide",
             },
             {
               icon: Trophy,

@@ -28,7 +28,9 @@ const ContactSection = () => {
           className="flex flex-col sm:flex-row items-center justify-center gap-6"
         >
           <a
-            href="mailto:swayam@example.com"
+            href="https://mail.google.com/mail/?view=cm&to=swayam@example.com"
+            target="_blank"
+            rel="noopener noreferrer"
             className="flex items-center gap-3 px-6 py-3 rounded-lg border border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 font-mono text-sm"
           >
             <Mail size={18} />
@@ -40,7 +42,7 @@ const ContactSection = () => {
           </div>
           <div className="flex items-center gap-2 text-muted-foreground text-sm">
             <MapPin size={16} />
-            <span>Chandigarh, India</span>
+            <span>Delhi, India</span>
           </div>
         </motion.div>
       </div>
