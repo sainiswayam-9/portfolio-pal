@@ -28,7 +28,7 @@ const ContactSection = () => {
           className="flex flex-col sm:flex-row items-center justify-center gap-6"
         >
           <a
-            href="https://mail.google.com/mail/?view=cm&to=swayam@example.com"
+            href="https://mail.google.com/mail/?view=cm&to=swayamsaini9@gmail.com"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-3 px-6 py-3 rounded-lg border border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 font-mono text-sm"
