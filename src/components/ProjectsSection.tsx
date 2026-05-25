@@ -79,7 +79,6 @@ const projects = [
       "Implemented secure token verification, role-aware API access, and dynamic category-based data management, supporting real-time search, download, and CRUD operations across structured datasets.",
     ],
   },
-  },
 ];
 
 const ProjectsSection = () => {
