@@ -3,19 +3,23 @@ import { motion } from "framer-motion";
 const skillCategories = [
   {
     title: "Languages",
-    skills: ["Python", "C/C++", "SQL", "JavaScript", "HTML5", "CSS3"],
+    skills: ["Python", "C", "C++", "JavaScript", "HTML", "CSS", "SQL"],
   },
   {
-    title: "ML / AI",
-    skills: ["PyTorch", "TensorFlow", "Keras", "Scikit-Learn", "OpenCV", "HuggingFace", "LangChain", "XGBoost"],
+    title: "Backend Development",
+    skills: ["Node.js", "Flask", "REST APIs", "WebSockets"],
   },
   {
-    title: "Frameworks",
-    skills: ["Flask", "Streamlit", "FastAPI", "NumPy", "Pandas", "NetworkX", "Matplotlib"],
+    title: "Databases",
+    skills: ["MySQL", "PostgreSQL", "MongoDB"],
   },
   {
-    title: "Tools & Platforms",
-    skills: ["Git/GitHub", "AWS", "Firebase", "Supabase", "Postman", "Linux", "MongoDB", "MySQL"],
+    title: "Developer Tools",
+    skills: ["Git", "GitHub", "Docker", "Linux", "AWS (basics)", "Firebase", "Postman", "Jupyter Notebook", "React Native"],
+  },
+  {
+    title: "Machine Learning",
+    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "XGBoost", "NumPy", "Pandas", "OpenCV", "NLP", "Transformers", "LangChain"],
   },
 ];
 
