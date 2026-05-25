@@ -41,6 +41,19 @@ const projects = [
     ],
   },
   {
+    title: "Smart Evacuation Route",
+    period: "Aug 2024 – Dec 2024",
+    tech: ["Python", "Streamlit", "Folium", "OSMnx", "NetworkX"],
+    icon: Route,
+    github: "https://github.com/sainiswayam-9/Smart-Evacuation_Route",
+    live: "https://smart-evacuation-route.onrender.com/",
+    highlights: [
+      "Designed an intelligent evacuation planning system to compute safe routes during emergencies by dynamically avoiding hazardous zones in urban road networks.",
+      "Implemented a custom A* algorithm on OSMnx road graphs (~100k edges) for adaptive, heuristic-optimized pathfinding.",
+      "Reduced path computation time by ~35% compared to Dijkstra and built an interactive Streamlit + Folium dashboard for real-time route visualization with distance and travel-time metrics.",
+    ],
+  },
+  {
     title: "Flight Price Predictor",
     period: "Aug 2024 – Dec 2024",
     tech: ["XGBoost", "Flask", "Pandas", "Scikit-Learn", "Seaborn", "HTML"],
@@ -64,19 +77,6 @@ const projects = [
       "Built a role-based access control (RBAC) platform to securely manage authentication, authorization, and data operations across multi-user workflows using JWT-based access control.",
       "Designed decoupled Auth and Data services with FastAPI and MongoDB, implementing role-specific permissions, CSV/Excel ingestion pipelines, and approval-based change request workflows.",
       "Implemented secure token verification, role-aware API access, and dynamic category-based data management, supporting real-time search, download, and CRUD operations across structured datasets.",
-    ],
-  },
-  {
-    title: "Smart Evacuation Route",
-    period: "Aug 2024 – Dec 2024",
-    tech: ["Python", "Streamlit", "Folium", "OSMnx", "NetworkX"],
-    icon: Route,
-    github: "https://github.com/sainiswayam-9/Smart-Evacuation_Route",
-    live: "https://smart-evacuation-route.onrender.com/",
-    highlights: [
-      "Designed an intelligent evacuation planning system to compute safe routes during emergencies by dynamically avoiding hazardous zones in urban road networks.",
-      "Implemented a custom A* algorithm on OSMnx road graphs (~100k edges) for adaptive, heuristic-optimized pathfinding.",
-      "Reduced path computation time by ~35% compared to Dijkstra and built an interactive Streamlit + Folium dashboard for real-time route visualization with distance and travel-time metrics.",
     ],
   },
 ];
