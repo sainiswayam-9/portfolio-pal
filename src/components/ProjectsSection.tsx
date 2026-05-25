@@ -55,7 +55,7 @@ const projects = [
   },
   {
     title: "RBAC System (Auth + Data Services)",
-    period: "May 2025 – Jul 2025",
+    period: "Jan 2026 – May 2026",
     tech: ["FastAPI", "MongoDB", "JWT", "Python", "Docker", "Pandas"],
     icon: ShieldCheck,
     github: "https://github.com/anjulchauhan24/rbac_system",
