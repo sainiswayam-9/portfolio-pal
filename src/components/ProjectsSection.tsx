@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { ExternalLink, Github, Eye, Brain, Route, Banana } from "lucide-react";
+import { ExternalLink, Github, Eye, Brain, Route, Banana, Plane, ShieldCheck } from "lucide-react";
 
 const projects = [
   {
@@ -38,6 +38,32 @@ const projects = [
       "Built a vision-based freshness scoring system to automate banana quality assessment, enabling scalable inspection workflows in retail and agricultural supply chains.",
       "Leveraged a modified GoogLeNet architecture on ~6k labeled images and improved robustness using augmentation, color normalization, and texture-based feature extraction.",
       "Achieved R² = 0.88 and MAE = 6.7, reducing baseline MAE by 44%; containerized and deployed the real-time inference service on AWS EC2 using Docker with HTTPS-enabled custom domain hosting.",
+    ],
+  },
+  {
+    title: "Flight Price Predictor",
+    period: "Aug 2024 – Dec 2024",
+    tech: ["XGBoost", "Flask", "Pandas", "Scikit-Learn", "Seaborn", "HTML"],
+    icon: Plane,
+    github: "https://github.com/sainiswayam-9/Flight-Price-Predictor",
+    live: null,
+    highlights: [
+      "Built a price prediction model to estimate flight fares under dynamic demand-supply conditions.",
+      "Engineered features from ~10k records including travel date/time components, stop counts, and encoded route and airline variables; compared Linear Regression, Random Forest, and XGBoost using cross-validation.",
+      "Achieved R² = 0.958 and RMSE = 4653 with XGBoost, reducing baseline error by 79.5%, and deployed the model as a Flask API for real-time price prediction.",
+    ],
+  },
+  {
+    title: "RBAC System (Auth + Data Services)",
+    period: "May 2025 – Jul 2025",
+    tech: ["FastAPI", "MongoDB", "JWT", "Python", "Docker", "Pandas"],
+    icon: ShieldCheck,
+    github: "https://github.com/anjulchauhan24/rbac_system",
+    live: null,
+    highlights: [
+      "Built a role-based access control (RBAC) platform to securely manage authentication, authorization, and data operations across multi-user workflows using JWT-based access control.",
+      "Designed decoupled Auth and Data services with FastAPI and MongoDB, implementing role-specific permissions, CSV/Excel ingestion pipelines, and approval-based change request workflows.",
+      "Implemented secure token verification, role-aware API access, and dynamic category-based data management, supporting real-time search, download, and CRUD operations across structured datasets.",
     ],
   },
   {
