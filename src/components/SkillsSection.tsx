@@ -34,7 +34,7 @@ const SkillsSection = () => {
           transition={{ duration: 0.6 }}
         >
           <p className="font-mono text-primary text-sm mb-2">// skills</p>
-          <h2 className="font-heading text-3xl md:text-4xl font-bold mb-10">
+          <h2 className="text-3xl md:text-4xl font-bold mb-10">
             Tech <span className="gradient-text">Stack</span>
           </h2>
         </motion.div>

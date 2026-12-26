@@ -1,78 +1,52 @@
 import { motion } from "framer-motion";
-import { Github, Linkedin, Mail, ChevronDown } from "lucide-react";
+import { ArrowDown, Github, Linkedin, Mail } from "lucide-react";
 
-const HeroSection = () => {
-  return (
-    <section className="min-h-screen flex flex-col items-center justify-center section-padding relative overflow-hidden">
-      {/* Grid background */}
-      <div className="absolute inset-0 opacity-[0.03]" style={{
-        backgroundImage: "linear-gradient(hsl(160 100% 50%) 1px, transparent 1px), linear-gradient(90deg, hsl(160 100% 50%) 1px, transparent 1px)",
-        backgroundSize: "60px 60px",
-      }} />
+const socialLinks = [
+  { label: "GitHub", href: "https://github.com/sainiswayam-9", icon: Github },
+  { label: "LinkedIn", href: "https://linkedin.com", icon: Linkedin },
+  { label: "Email", href: "https://mail.google.com/mail/?view=cm&to=swayamsaini9@gmail.com", icon: Mail },
+];
 
-      <motion.div
-        initial={{ opacity: 0, y: 30 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, delay: 0.3 }}
-        className="text-center relative z-10 max-w-3xl"
-      >
-        <p className="font-mono text-primary text-sm mb-4 tracking-widest uppercase">
-          Hello, I'm
-        </p>
-
-        <h1 className="font-heading text-5xl md:text-7xl font-bold mb-4">
-          <span className="gradient-text">Swayam Saini</span>
-        </h1>
-
-        <div className="font-mono text-muted-foreground text-lg md:text-xl mb-8 flex items-center justify-center gap-2">
-          <span className="text-primary">$</span>
-          <span>ML Engineer & CS Student</span>
-          <span className="inline-block w-2.5 h-5 bg-primary animate-blink" />
-        </div>
-
-        <p className="text-secondary-foreground text-base md:text-lg max-w-xl mx-auto mb-10 leading-relaxed">
-          B.Tech in Computer Science at NIT Delhi. Passionate about Machine Learning, 
-          Deep Learning, and building intelligent systems that solve real-world problems.
-        </p>
-
-        <div className="flex items-center justify-center gap-4 mb-16">
-          <a
-            href="https://github.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-3 rounded-lg border border-border hover:border-primary hover:text-primary transition-all duration-300 card-hover"
-          >
-            <Github size={20} />
-          </a>
-          <a
-            href="https://linkedin.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-3 rounded-lg border border-border hover:border-primary hover:text-primary transition-all duration-300 card-hover"
-          >
-            <Linkedin size={20} />
-          </a>
-          <a
-            href="https://mail.google.com/mail/?view=cm&to=swayamsaini9@gmail.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="p-3 rounded-lg border border-border hover:border-primary hover:text-primary transition-all duration-300 card-hover"
-          >
-            <Mail size={20} />
-          </a>
-        </div>
-
-        <motion.a
+const HeroSection = () => (
+  <section id="top" className="hero flex min-h-[85svh] items-center border-b border-border px-6 pb-20 pt-32">
+    <motion.div
+      initial={{ opacity: 0, y: 16 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.5 }}
+      className="mx-auto w-full max-w-5xl"
+    >
+      <p className="mb-5 font-mono text-sm text-primary">Hello, I'm</p>
+      <h1 className="mb-5 text-5xl font-bold tracking-tight sm:text-7xl lg:text-8xl">
+        Swayam Saini
+      </h1>
+      <p className="mb-5 text-xl font-medium text-primary sm:text-2xl">ML Engineer &amp; CS Student</p>
+      <p className="mb-9 max-w-xl text-base leading-relaxed text-secondary-foreground sm:text-lg">
+        B.Tech in Computer Science at NIT Delhi. Passionate about Machine Learning,
+        Deep Learning, and building intelligent systems that solve real-world problems.
+      </p>
+      <div className="flex flex-wrap items-center gap-3">
+        <a
           href="#about"
-          animate={{ y: [0, 8, 0] }}
-          transition={{ repeat: Infinity, duration: 2 }}
-          className="text-muted-foreground hover:text-primary transition-colors"
+          className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-primary px-4 text-sm font-semibold text-primary-foreground transition-colors hover:bg-accent"
         >
-          <ChevronDown size={28} />
-        </motion.a>
-      </motion.div>
-    </section>
-  );
-};
+          About me
+          <ArrowDown size={16} aria-hidden="true" />
+        </a>
+        {socialLinks.map(({ label, href, icon: Icon }) => (
+          <a
+            key={label}
+            href={href}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={label}
+            className="inline-flex size-11 items-center justify-center rounded-lg border border-border bg-card transition-colors hover:border-primary hover:text-primary"
+          >
+            <Icon size={18} aria-hidden="true" />
+          </a>
+        ))}
+      </div>
+    </motion.div>
+  </section>
+);
 
 export default HeroSection;

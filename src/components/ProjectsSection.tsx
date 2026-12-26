@@ -92,7 +92,7 @@ const ProjectsSection = () => {
           transition={{ duration: 0.6 }}
         >
           <p className="font-mono text-primary text-sm mb-2">// projects</p>
-          <h2 className="font-heading text-3xl md:text-4xl font-bold mb-10">
+          <h2 className="text-3xl md:text-4xl font-bold mb-10">
             Featured <span className="gradient-text">Work</span>
           </h2>
         </motion.div>
@@ -112,7 +112,7 @@ const ProjectsSection = () => {
                 <span className="font-mono text-xs text-muted-foreground">{project.period}</span>
               </div>
 
-              <h3 className="font-heading font-semibold text-lg mb-3 group-hover:text-primary transition-colors">
+              <h3 className="font-semibold text-lg mb-3 group-hover:text-primary transition-colors">
                 {project.title}
               </h3>
 

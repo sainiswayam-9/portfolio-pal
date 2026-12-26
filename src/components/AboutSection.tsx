@@ -12,7 +12,7 @@ const AboutSection = () => {
           transition={{ duration: 0.6 }}
         >
           <p className="font-mono text-primary text-sm mb-2">// about me</p>
-          <h2 className="font-heading text-3xl md:text-4xl font-bold mb-10">
+          <h2 className="text-3xl md:text-4xl font-bold mb-10">
             Who I <span className="gradient-text">Am</span>
           </h2>
         </motion.div>
@@ -44,7 +44,7 @@ const AboutSection = () => {
               className="p-6 rounded-xl border border-border bg-card card-hover"
             >
               <item.icon className="text-primary mb-4" size={24} />
-              <h3 className="font-heading font-semibold text-lg mb-2">{item.title}</h3>
+              <h3 className="font-semibold text-lg mb-2">{item.title}</h3>
               <p className="text-muted-foreground text-sm leading-relaxed">{item.desc}</p>
             </motion.div>
           ))}
