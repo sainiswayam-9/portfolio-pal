@@ -12,7 +12,7 @@ const ExperienceSection = () => {
           transition={{ duration: 0.6 }}
         >
           <p className="font-mono text-primary text-sm mb-2">// experience & certs</p>
-          <h2 className="font-heading text-3xl md:text-4xl font-bold mb-10">
+          <h2 className="text-3xl md:text-4xl font-bold mb-10">
             Experience & <span className="gradient-text">Certifications</span>
           </h2>
         </motion.div>
@@ -28,7 +28,7 @@ const ExperienceSection = () => {
           <div className="flex items-center gap-3 mb-4">
             <Briefcase className="text-primary" size={20} />
             <div>
-              <h3 className="font-heading font-semibold text-lg">McKinsey Forward Program</h3>
+              <h3 className="font-semibold text-lg">McKinsey Forward Program</h3>
               <p className="text-muted-foreground text-sm font-mono">McKinsey & Company · 2025</p>
             </div>
           </div>

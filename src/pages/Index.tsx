@@ -6,18 +6,18 @@ import ProjectsSection from "@/components/ProjectsSection";
 import ExperienceSection from "@/components/ExperienceSection";
 import ContactSection from "@/components/ContactSection";
 
-const Index = () => {
-  return (
-    <div className="min-h-screen bg-background">
-      <Navbar />
+const Index = () => (
+  <>
+    <Navbar />
+    <main>
       <HeroSection />
       <AboutSection />
       <SkillsSection />
       <ProjectsSection />
       <ExperienceSection />
       <ContactSection />
-    </div>
-  );
-};
+    </main>
+  </>
+);
 
 export default Index;

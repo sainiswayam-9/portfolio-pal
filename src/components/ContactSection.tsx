@@ -12,7 +12,7 @@ const ContactSection = () => {
           transition={{ duration: 0.6 }}
         >
           <p className="font-mono text-primary text-sm mb-2">// contact</p>
-          <h2 className="font-heading text-3xl md:text-4xl font-bold mb-4">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">
             Get In <span className="gradient-text">Touch</span>
           </h2>
           <p className="text-muted-foreground mb-10 max-w-md mx-auto">
